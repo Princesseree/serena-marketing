@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serena · Marketing Digital</title>
+  <meta name="description" content="Especialista en marketing digital. Gestión de redes, publicidad paga, contenido, estrategia, diseño gráfico y fotografía para tu marca." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --rose: #F2A7B8;
+      --rose-light: #FDE8EE;
+      --rose-mid: #E8849A;
+      --rose-dark: #C05070;
+      --beige: #FAF3EE;
+      --beige-mid: #EDE0D4;
+      --beige-dark: #C8B0A0;
+      --text-dark: #3A2A2A;
+      --text-mid: #7A5A5A;
+      --text-light: #B08888;
+      --white: #FFFCFA;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--white); color: var(--text-dark); }
+
+    /* NAV */
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1.2rem 3rem; background: var(--white);
+      border-bottom: 0.5px solid var(--beige-mid);
+      position: sticky; top: 0; z-index: 100;
+    }
+    .nav-logo { font-family: 'Playfair Display', serif; font-size: 22px; color: var(--rose-dark); letter-spacing: 0.5px; text-decoration: none; }
+    .nav-links { display: flex; gap: 2rem; }
+    .nav-links a { font-size: 14px; color: var(--text-mid); text-decoration: none; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--rose-dark); }
+    .nav-cta {
+      background: var(--rose-dark); color: #fff;
+      border: none; border-radius: 40px;
+      padding: 9px 22px; font-size: 14px; font-family: 'DM Sans', sans-serif;
+      cursor: pointer; transition: background 0.2s; text-decoration: none; display: inline-block;
+    }
+    .nav-cta:hover { background: var(--rose-mid); }
+
+    /* HERO */
+    .hero {
+      background: var(--beige); text-align: center;
+      padding: 6rem 3rem 5rem; position: relative; overflow: hidden;
+    }
+    .hero-dot { position: absolute; border-radius: 50%; background: var(--rose-light); opacity: 0.6; }
+    .hero-dot.a { width: 220px; height: 220px; top: -60px; left: -60px; }
+    .hero-dot.b { width: 140px; height: 140px; bottom: -40px; right: -30px; }
+    .hero-dot.c { width: 80px; height: 80px; top: 30px; right: 120px; }
+    .hero-tag {
+      display: inline-block; background: var(--rose-light); color: var(--rose-dark);
+      font-size: 12px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase;
+      padding: 6px 16px; border-radius: 40px; margin-bottom: 1.5rem;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif; font-size: 52px; line-height: 1.2;
+      color: var(--text-dark); margin-bottom: 1.2rem; font-weight: 400; position: relative; z-index: 1;
+    }
+    .hero h1 em { color: var(--rose-dark); font-style: italic; }
+    .hero p { font-size: 17px; color: var(--text-mid); max-width: 520px; margin: 0 auto 2.5rem; line-height: 1.7; position: relative; z-index: 1; }
+    .hero-btns { display: flex; gap: 1rem; justify-content: center; position: relative; z-index: 1; flex-wrap: wrap; }
+    .btn-primary { background: var(--rose-dark); color: #fff; border: none; border-radius: 40px; padding: 13px 30px; font-size: 15px; font-family: 'DM Sans', sans-serif; cursor: pointer; transition: background 0.2s; text-decoration: none; display: inline-block; }
+    .btn-primary:hover { background: var(--rose-mid); }
+    .btn-secondary { background: transparent; color: var(--rose-dark); border: 1.5px solid var(--rose-dark); border-radius: 40px; padding: 13px 30px; font-size: 15px; font-family: 'DM Sans', sans-serif; cursor: pointer; transition: all 0.2s; text-decoration: none; display: inline-block; }
+    .btn-secondary:hover { background: var(--rose-light); }
+
+    /* STATS */
+    .stats-bar { background: var(--white); display: flex; justify-content: center; border-top: 0.5px solid var(--beige-mid); border-bottom: 0.5px solid var(--beige-mid); flex-wrap: wrap; }
+    .stat-item { text-align: center; padding: 2rem 3rem; border-right: 0.5px solid var(--beige-mid); flex: 1; min-width: 140px; }
+    .stat-item:last-child { border-right: none; }
+    .stat-num { font-family: 'Playfair Display', serif; font-size: 32px; color: var(--rose-dark); }
+    .stat-label { font-size: 13px; color: var(--text-light); margin-top: 4px; }
+
+    /* SECTIONS */
+    section { padding: 5rem 3rem; }
+    .section-label { font-size: 11px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: var(--rose-mid); margin-bottom: 0.8rem; }
+    .section-title { font-family: 'Playfair Display', serif; font-size: 36px; color: var(--text-dark); font-weight: 400; margin-bottom: 0.6rem; }
+    .section-sub { font-size: 16px; color: var(--text-mid); max-width: 480px; line-height: 1.6; }
+
+    /* SERVICES */
+    .services { background: var(--beige); }
+    .services-header { text-align: center; margin-bottom: 3rem; }
+    .services-header .section-sub { margin: 0 auto; }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.2rem; max-width: 960px; margin: 0 auto; }
+    .service-card { background: var(--white); border-radius: 16px; padding: 1.8rem 1.4rem; border: 0.5px solid var(--beige-mid); transition: border-color 0.2s, transform 0.2s; }
+    .service-card:hover { border-color: var(--rose); transform: translateY(-3px); }
+    .service-icon { width: 44px; height: 44px; border-radius: 12px; background: var(--rose-light); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
+    .service-icon i { font-size: 20px; color: var(--rose-dark); }
+    .service-card h3 { font-size: 15px; font-weight: 500; color: var(--text-dark); margin-bottom: 0.5rem; }
+    .service-card p { font-size: 13px; color: var(--text-mid); line-height: 1.6; }
+
+    /* ABOUT */
+    .about { background: var(--white); display: flex; align-items: center; gap: 4rem; flex-wrap: wrap; }
+    .about-img { width: 260px; height: 320px; background: var(--rose-light); border-radius: 120px 120px 80px 80px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+    .about-img-inner { width: 200px; height: 200px; border-radius: 50%; background: var(--beige-mid); display: flex; align-items: center; justify-content: center; }
+    .about-img-inner i { font-size: 72px; color: var(--rose-dark); }
+    .about-text { flex: 1; min-width: 260px; }
+    .about-text p { font-size: 16px; color: var(--text-mid); line-height: 1.8; margin-bottom: 1rem; }
+    .about-pills { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1.5rem; }
+    .pill { background: var(--rose-light); color: var(--rose-dark); font-size: 12px; font-weight: 500; padding: 5px 14px; border-radius: 40px; }
+
+    /* PROCESS */
+    .process { background: var(--beige); }
+    .process-header { text-align: center; margin-bottom: 3rem; }
+    .process-header .section-sub { margin: 0 auto; }
+    .process-steps { display: flex; max-width: 900px; margin: 0 auto; flex-wrap: wrap; }
+    .process-step { flex: 1; min-width: 180px; text-align: center; padding: 1.5rem 1rem; position: relative; }
+    .step-num { width: 44px; height: 44px; border-radius: 50%; background: var(--rose-dark); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 16px; font-family: 'Playfair Display', serif; margin: 0 auto 1rem; }
+    .process-step h4 { font-size: 14px; font-weight: 500; color: var(--text-dark); margin-bottom: 0.4rem; }
+    .process-step p { font-size: 13px; color: var(--text-mid); line-height: 1.5; }
+    .step-connector { position: absolute; top: 50px; left: calc(50% + 22px); right: calc(-50% + 22px); height: 1px; background: var(--beige-mid); }
+
+    /* CONTACT */
+    .contact { background: var(--white); }
+    .contact-inner { max-width: 600px; margin: 0 auto; text-align: center; }
+    .contact-inner .section-title { margin-bottom: 0.5rem; }
+    .contact-inner .section-sub { margin: 0 auto 2.5rem; }
+    .contact-form { text-align: left; display: flex; flex-direction: column; gap: 1rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group label { font-size: 13px; color: var(--text-mid); font-weight: 500; }
+    .form-group input, .form-group select, .form-group textarea { border: 1px solid var(--beige-mid); border-radius: 10px; padding: 11px 14px; font-size: 14px; font-family: 'DM Sans', sans-serif; background: var(--beige); color: var(--text-dark); outline: none; width: 100%; transition: border-color 0.2s; }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--rose); }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+    .form-submit { background: var(--rose-dark); color: #fff; border: none; border-radius: 40px; padding: 14px 36px; font-size: 15px; font-family: 'DM Sans', sans-serif; cursor: pointer; transition: background 0.2s; width: 100%; margin-top: 0.5rem; }
+    .form-submit:hover { background: var(--rose-mid); }
+    .contact-alts { display: flex; gap: 1rem; justify-content: center; margin-top: 1.8rem; flex-wrap: wrap; }
+    .contact-alt-btn { display: flex; align-items: center; gap: 8px; border: 1px solid var(--beige-mid); border-radius: 40px; padding: 10px 20px; font-size: 14px; font-family: 'DM Sans', sans-serif; color: var(--text-mid); background: var(--beige); text-decoration: none; transition: all 0.2s; }
+    .contact-alt-btn i { font-size: 18px; }
+    .contact-alt-btn.wa { color: var(--text-dark); }
+    .contact-alt-btn.wa:hover { border-color: #25D366; color: #128C5E; }
+
+    /* FOOTER */
+    footer { background: var(--text-dark); color: var(--beige-mid); text-align: center; padding: 2rem 3rem; }
+    .footer-logo { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--rose); margin-bottom: 0.5rem; }
+    .footer-links { display: flex; gap: 1.5rem; justify-content: center; margin: 1rem 0; flex-wrap: wrap; }
+    .footer-links a { font-size: 13px; color: var(--beige-dark); text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--rose); }
+    .footer-social { display: flex; gap: 1rem; justify-content: center; margin-top: 1rem; }
+    .footer-social a { width: 36px; height: 36px; border-radius: 50%; border: 0.5px solid #5A4040; display: flex; align-items: center; justify-content: center; color: var(--beige-dark); text-decoration: none; transition: all 0.2s; }
+    .footer-social a:hover { border-color: var(--rose); color: var(--rose); }
+    footer p { font-size: 13px; color: var(--text-light); margin-top: 1rem; }
+
+    /* WHATSAPP FLOTANTE */
+    .wa-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 200; background: #25D366; color: #fff; border-radius: 50%; width: 56px; height: 56px; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: transform 0.2s, background 0.2s; box-shadow: 0 4px 16px rgba(37,211,102,0.35); }
+    .wa-float:hover { transform: scale(1.1); background: #1ebe5d; }
+    .wa-float i { font-size: 28px; }
+    .wa-tooltip { position: fixed; bottom: 5.4rem; right: 2rem; z-index: 200; background: var(--text-dark); color: #fff; font-size: 13px; font-family: 'DM Sans', sans-serif; padding: 6px 14px; border-radius: 20px; white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity 0.2s; }
+    .wa-float:hover ~ .wa-tooltip { opacity: 1; }
+
+    /* TOAST */
+    #toast { display: none; position: fixed; bottom: 2rem; left: 50%; transform: translateX(-50%); background: var(--rose-dark); color: #fff; padding: 12px 24px; border-radius: 40px; font-size: 14px; z-index: 999; }
+    #toast.show { display: block; }
+
+    /* RESPONSIVE */
+    @media (max-width: 700px) {
+      nav { padding: 1rem 1.2rem; }
+      .nav-links { display: none; }
+      .hero h1 { font-size: 34px; }
+      section { padding: 3.5rem 1.2rem; }
+      .about { flex-direction: column; align-items: center; }
+      .form-row { grid-template-columns: 1fr; }
+      .stat-item { padding: 1.5rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="#inicio">Serena</a>
+  <div class="nav-links">
+    <a href="#servicios">Servicios</a>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+  <a class="nav-cta" href="#contacto">Pedí tu presupuesto</a>
+</nav>
+
+<section class="hero" id="inicio">
+  <div class="hero-dot a"></div>
+  <div class="hero-dot b"></div>
+  <div class="hero-dot c"></div>
+  <div class="hero-tag">Marketing Digital ✦</div>
+  <h1>Transformá tu marca<br>en algo <em>irresistible</em></h1>
+  <p>Ayudo a marcas y negocios a brillar online con estrategia, creatividad y resultados reales.</p>
+  <div class="hero-btns">
+    <a class="btn-primary" href="#contacto">Quiero un presupuesto</a>
+    <a class="btn-secondary" href="#servicios">Ver servicios</a>
+  </div>
+</section>
+
+<div class="stats-bar">
+  <div class="stat-item"><div class="stat-num">+50</div><div class="stat-label">Clientes activos</div></div>
+  <div class="stat-item"><div class="stat-num">+3</div><div class="stat-label">Años de experiencia</div></div>
+  <div class="stat-item"><div class="stat-num">+120</div><div class="stat-label">Proyectos realizados</div></div>
+  <div class="stat-item"><div class="stat-num">100%</div><div class="stat-label">Atención personalizada</div></div>
+</div>
+
+<section class="services" id="servicios">
+  <div class="services-header">
+    <div class="section-label">Lo que hago</div>
+    <h2 class="section-title">Mis servicios</h2>
+    <p class="section-sub">Soluciones digitales a medida para que tu marca crezca, se vea bien y conecte con tu audiencia.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon"><i class="ti ti-brand-instagram" aria-hidden="true"></i></div>
+      <h3>Gestión de redes sociales</h3>
+      <p>Manejo integral de tus redes: calendario editorial, publicación y análisis de métricas.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="ti ti-speakerphone" aria-hidden="true"></i></div>
+      <h3>Publicidad paga</h3>
+      <p>Campañas en Meta Ads y Google Ads optimizadas para maximizar tu retorno de inversión.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="ti ti-writing" aria-hidden="true"></i></div>
+      <h3>Creación de contenido</h3>
+      <p>Contenido que atrae, entretiene y convierte: textos, reels, stories y más.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="ti ti-target" aria-hidden="true"></i></div>
+      <h3>Estrategia digital</h3>
+      <p>Planificación estratégica para que cada acción tenga un propósito claro y medible.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="ti ti-color-swatch" aria-hidden="true"></i></div>
+      <h3>Diseño gráfico</h3>
+      <p>Piezas visuales que reflejan la esencia de tu marca y generan impacto inmediato.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="ti ti-camera" aria-hidden="true"></i></div>
+      <h3>Fotografía</h3>
+      <p>Sesiones profesionales para productos, marcas personales y contenido de redes.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="sobre-mi">
+  <div class="about-img">
+    <div class="about-img-inner"><i class="ti ti-user" aria-hidden="true"></i></div>
+  </div>
+  <div class="about-text">
+    <div class="section-label">Sobre mí</div>
+    <h2 class="section-title">Hola, soy Serena ✨</h2>
+    <p>Soy especialista en marketing digital con pasión por construir marcas que dejan huella. Trabajo con negocios de todos los rubros ayudándolos a comunicar mejor, atraer más clientes y crecer de forma sostenida en el mundo digital.</p>
+    <p>Cada proyecto lo trato como si fuera mío, con atención al detalle, creatividad y mucha dedicación.</p>
+    <div class="about-pills">
+      <span class="pill">Estrategia digital</span>
+      <span class="pill">Contenido creativo</span>
+      <span class="pill">Análisis de datos</span>
+      <span class="pill">Diseño visual</span>
+      <span class="pill">Fotografía</span>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="proceso">
+  <div class="process-header">
+    <div class="section-label">Cómo trabajo</div>
+    <h2 class="section-title">El proceso</h2>
+    <p class="section-sub">Simple, claro y enfocado en resultados. Así es como arrancamos juntos.</p>
+  </div>
+  <div class="process-steps">
+    <div class="process-step"><div class="step-num">1</div><h4>Diagnóstico</h4><p>Entiendo tu negocio, objetivos y audiencia ideal.</p><div class="step-connector"></div></div>
+    <div class="process-step"><div class="step-num">2</div><h4>Estrategia</h4><p>Armo un plan personalizado con acciones concretas.</p><div class="step-connector"></div></div>
+    <div class="process-step"><div class="step-num">3</div><h4>Ejecución</h4><p>Implementamos juntos con foco en la calidad.</p><div class="step-connector"></div></div>
+    <div class="process-step"><div class="step-num">4</div><h4>Resultados</h4><p>Medimos, ajustamos y seguimos creciendo.</p></div>
+  </div>
+</section>
+
+<section class="contact" id="contacto">
+  <div class="contact-inner">
+    <div class="section-label">Trabajemos juntos</div>
+    <h2 class="section-title">Pedí tu presupuesto</h2>
+    <p class="section-sub">Contame sobre tu proyecto y te respondo con una propuesta personalizada en menos de 48 hs.</p>
+    <div class="contact-form">
+      <div class="form-row">
+        <div class="form-group"><label for="nombre">Tu nombre</label><input id="nombre" type="text" placeholder="Florencia García" /></div>
+        <div class="form-group"><label for="email">Email</label><input id="email" type="email" placeholder="flor@email.com" /></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label for="negocio">Tipo de negocio</label><input id="negocio" type="text" placeholder="Ej: tienda de ropa, restaurante..." /></div>
+        <div class="form-group">
+          <label for="servicio">Servicio de interés</label>
+          <select id="servicio">
+            <option value="">Seleccioná uno...</option>
+            <option>Gestión de redes sociales</option>
+            <option>Publicidad paga</option>
+            <option>Creación de contenido</option>
+            <option>Estrategia digital</option>
+            <option>Diseño gráfico</option>
+            <option>Fotografía</option>
+            <option>Pack completo</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group"><label for="mensaje">Contame sobre tu proyecto</label><textarea id="mensaje" placeholder="¿Qué necesitás? ¿Cuáles son tus objetivos? Cuanto más detalles, mejor puedo ayudarte."></textarea></div>
+      <button class="form-submit" onclick="handleSubmit()">Enviar consulta ✦</button>
+    </div>
+    <div class="contact-alts">
+      <a class="contact-alt-btn wa" href="https://wa.me/541133667338?text=Hola%20Serena%2C%20me%20gustar%C3%ADa%20consultarte%20sobre%20tus%20servicios%20de%20marketing%20digital." target="_blank" rel="noopener">
+        <i class="ti ti-brand-whatsapp" aria-hidden="true"></i>
+        Escribime por WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Serena</div>
+  <div class="footer-links">
+    <a href="#servicios">Servicios</a>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+  <div class="footer-social">
+    <a href="https://wa.me/541133667338" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <i class="ti ti-brand-whatsapp" aria-hidden="true"></i>
+    </a>
+  </div>
+  <p>© 2025 Serena · Marketing Digital · Todos los derechos reservados</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/541133667338?text=Hola%20Serena%2C%20me%20gustar%C3%ADa%20consultarte%20sobre%20tus%20servicios%20de%20marketing%20digital." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+  <i class="ti ti-brand-whatsapp" aria-hidden="true"></i>
+</a>
+<div class="wa-tooltip">¡Escribime por WhatsApp!</div>
+
+<div id="toast">¡Consulta enviada! Te respondo pronto 🌸</div>
+
+<script>
+  function handleSubmit() {
+    const toast = document.getElementById('toast');
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 3500);
+  }
+</script>
+
+</body>
+</html>
